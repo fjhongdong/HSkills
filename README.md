@@ -1,3 +1,5 @@
+
+
 # HSkills - Claude Code 专业技能集合
 
 Claude Code 自用 Skills 集合，提供一系列专业领域的 AI 辅助技能扩展功能。
@@ -515,8 +517,6 @@ HSkills-1/
 │   │   ├── parse_script.py             # 剧本解析器
 │   │   ├── character_extractor.py      # 角色信息提取
 │   │   ├── scene_analyzer.py           # 场景分析
-│   │   ├── storyboard_generator.py     # 分镜生成
-│   │   ├── consistency_checker.py      # 一致性校验
 │   │   ├── storyboard_generator.py     # 分镜生成
 │   │   ├── consistency_checker.py      # 一致性校验
 │   │   ├── prompt_optimizer.py         # 提示词优化
